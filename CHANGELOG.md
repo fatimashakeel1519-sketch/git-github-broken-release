@@ -19,7 +19,7 @@
 ## Planned version sequence
 - `v1.0.0` — original README baseline commit: `dc8fd044039ea6ddf5d3cdca21fd2a3503a00dc9`.
 - `v1.0.1` — urgent README correction merge commit: `ba373293acd5deb9134b7723687d832b2abd6ac7`.
-- `v1.1.0` — recovered final main commit: `eba4d2b71d70a72b24ca92e2dcbd843e53a3f5d9`.
+- `v1.1.0` — tag the final `main` commit after the required teammate verification and release preparation are complete.
 
 **Release status:** The GitHub connector available in this session cannot create Git tags or publish GitHub Releases. The three version labels above are commit targets, not published tags/releases. Publish the tags and the `v1.1.0` GitHub Release before claiming this requirement is complete.
 
