@@ -6,4 +6,4 @@
 
 ## Getting Started
 
-Place your work in the drafts/ folder.
+Complete [CHECKLIST.md](CHECKLIST.md), then place your work in the drafts/ folder.
