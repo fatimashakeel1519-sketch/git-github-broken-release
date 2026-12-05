@@ -1,7 +1,7 @@
 # Submission Checklist
 
 - [ ] Read the project instructions in `README.md`.
-- [ ] Place the completed assignment files in the `submissions/` folder.
+- [ ] Place the completed assignment files in the `drafts/` folder.
 - [ ] Include the repository URL and final release URL.
 - [ ] Include links to the conflict-resolution commit, faulty commit, and revert commit.
 - [ ] Include the output of `git log --graph --oneline --decorate --all` from the working clone.
