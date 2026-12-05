@@ -1,0 +1,3 @@
+# Individual Response
+
+If I had accepted only Student A's version of the conflicting README line, the README would have linked to `CHECKLIST.md` but still directed users to the `drafts/` folder. A student following those instructions would place their completed work in the wrong folder instead of `submissions/`. The merged resolution keeps the checklist link and the correct `submissions/` destination together.
