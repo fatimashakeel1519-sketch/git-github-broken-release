@@ -1,0 +1,3 @@
+Project status: stable
+Release channel: classroom
+Owner: AICT Lab
