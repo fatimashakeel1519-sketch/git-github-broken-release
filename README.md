@@ -6,4 +6,7 @@
 
 ## Getting Started
 
-Place your work in the submissions/ folder.
+Read [PROJECT_WORKFLOW.md](PROJECT_WORKFLOW.md) for the branch and pull-request workflow. Complete [CHECKLIST.md](CHECKLIST.md), then place your work in the `submissions/` folder.
+
+## Release notes
+See [CHANGELOG.md](CHANGELOG.md) for the documented release history and recovery procedure.
