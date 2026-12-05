@@ -1,19 +1,18 @@
 # Changelog
 
-## v1.1.0 — Final documented release
-- Added project workflow and release verification guidance.
-- Documented the recovery process for a faulty change.
+## Documented final state
+- Added project workflow, assignment checklist, submission folder, and release recovery guidance.
+- Demonstrated a merge conflict in `conflict-demo.txt`; resolved it with a merge commit on the second branch.
+- Added and then reverted a deliberately faulty release-note file.
 
-## v1.0.1 — Urgent fix
-- Corrected the release documentation after the baseline.
+## Fault injection and recovery evidence
+- Faulty commit: `645a7e273a1b629089ba4de9d0ec1b645bdd7f7c`
+- Revert commit: `3a18dea9296c1fb0a8b3ebecab7a18a1fffac6cf`
+- Conflict-resolution merge commit: `392cb82d8a2e4b09929e88405fa40b7fc6cfdbd8`
 
-## v1.0.0 — Baseline
-- Established the initial documented project state.
+## Release history (planned labels)
+- `v1.0.0` — baseline
+- `v1.0.1` — urgent fix
+- `v1.1.0` — final documented state
 
-## Recovery procedure
-1. Identify the faulty commit with `git log --oneline`.
-2. Revert it with `git revert <commit-sha>`.
-3. Run the project's checks and inspect `git status`.
-4. Record the revert commit and verify the release notes.
-
-> Note: This changelog describes the intended exercise sequence. Record actual commit hashes and release links after those Git operations are performed.
+**Important:** These version labels are not published Git tags or GitHub Releases yet. Publish them in GitHub Releases and attach the correct commit after verifying the final state. Do not present the planned labels as completed releases.
